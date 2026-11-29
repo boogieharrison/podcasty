@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T10:34:06.247Z",
+ "updatedAt": "2026-11-29T19:22:11.408Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,20 @@
   }
  ],
  "episodes": [
+  {
+   "id": "0AH0Ys8tUlY",
+   "title": "Katastrofa tunguska i hipoteza czarnej dziury II prof. Szymon Kozłowski",
+   "channel": "UCvO1VxAIoV3E7IhQ6EAXxyQ",
+   "published": "2026-11-29T18:00:37+00:00",
+   "duration": null
+  },
+  {
+   "id": "AmPZcR7_H34",
+   "title": "Grażyna Kulczyk o pieniądzach, małżeństwie i wielkim biznesie",
+   "channel": "UCBGMZgxsjFo_S1KFp_l8nnA",
+   "published": "2026-11-29T16:00:21+00:00",
+   "duration": null
+  },
   {
    "id": "sGIf4INP5uc",
    "title": "Tomasz Stawiszyński: Chrześcijańskie małżeństwo to genialny wynalazek | #KulturaPoświęcona",
