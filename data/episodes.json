@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:45:33.398Z",
+ "updatedAt": "2026-12-01T02:23:59.536Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "kr6UoCT_l8s",
+   "title": "MENTZEN GRILLUJE #113: Kasa dla Kierwińskiego",
+   "channel": "PLvJueDNF55uCbuD-O7xKvg5cygZ3MfO_F",
+   "published": "2026-11-30T14:39:11+00:00",
+   "duration": null
+  },
   {
    "id": "0AH0Ys8tUlY",
    "title": "Katastrofa tunguska i hipoteza czarnej dziury II prof. Szymon Kozłowski",
