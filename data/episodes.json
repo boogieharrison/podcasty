@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T17:31:20.938Z",
+ "updatedAt": "2026-12-03T19:36:08.923Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "CDRtL3hOIVs",
+   "title": "Po co rządzącym Trybunał? | Nasłuch",
+   "channel": "UCUtQqcVDOl4_AKQh7rqfMPg~| nasłuch",
+   "published": "2026-12-02T20:21:48+00:00",
+   "duration": null
+  },
   {
    "id": "kr6UoCT_l8s",
    "title": "MENTZEN GRILLUJE #113: Kasa dla Kierwińskiego",
