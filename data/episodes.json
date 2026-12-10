@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:58:54.155Z",
+ "updatedAt": "2026-12-10T05:46:09.470Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "4pwheo2Cots",
+   "title": "Czy PiS ma sens? | Nasłuch",
+   "channel": "UCUtQqcVDOl4_AKQh7rqfMPg~| nasłuch",
+   "published": "2026-12-09T19:35:40+00:00",
+   "duration": null
+  },
   {
    "id": "Z1yYgw8fDMM",
    "title": "MENTZEN GRILLUJE #114: Spotkanie z Kosiniakiem",
