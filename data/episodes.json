@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T05:55:46.607Z",
+ "updatedAt": "2026-12-12T22:21:39.338Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,20 @@
   }
  ],
  "episodes": [
+  {
+   "id": "9uex85-uWhc",
+   "title": "Jan Rokita vs Wawrzyniec Rymkiewicz. Koniec Zachodu, inteligencji i Polski | #KulturaPoświęcona",
+   "channel": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
+   "published": "2026-12-12T09:00:06+00:00",
+   "duration": null
+  },
+  {
+   "id": "TIlh32akV8Q",
+   "title": "PROF. DUDEK: TUSK ATAKUJE TVN, TRUMP GROZI WYCOFANIEM WOJSK I UPADEK NETANJAHU | Dudek o Polityce",
+   "channel": "PL7rwi_whaW87TSZHm6IppkZ7KnqVcxAXM",
+   "published": "2026-12-11T19:00:08+00:00",
+   "duration": null
+  },
   {
    "id": "4pwheo2Cots",
    "title": "Czy PiS ma sens? | Nasłuch",
