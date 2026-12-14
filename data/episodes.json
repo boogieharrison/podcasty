@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T01:58:51.946Z",
+ "updatedAt": "2026-12-14T17:34:44.285Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,27 @@
   }
  ],
  "episodes": [
+  {
+   "id": "d-KWdJ0ybrc",
+   "title": "MENTZEN GRILLUJE #115: Trzy stracone lata Tuska",
+   "channel": "PLvJueDNF55uCbuD-O7xKvg5cygZ3MfO_F",
+   "published": "2026-12-14T15:31:01+00:00",
+   "duration": null
+  },
+  {
+   "id": "M-5nPhSIQKM",
+   "title": "Fathers Podcast #20 - Czy dziecko się opłaca - Błażej Staryszak / Grzegorz Uzdański",
+   "channel": "UC_Fq7UCqowN0GMwuu4GRgyg",
+   "published": "2026-12-14T12:01:27+00:00",
+   "duration": null
+  },
+  {
+   "id": "KlMZm-L-omA",
+   "title": "Fathers Podcast #19  - Jak nakarmić dyktatora (albo własne dziecko) - Witold Szabłowski",
+   "channel": "UC_Fq7UCqowN0GMwuu4GRgyg",
+   "published": "2026-12-14T11:54:09+00:00",
+   "duration": null
+  },
   {
    "id": "uKju2M-1l-s",
    "title": "AI zmienia naukę szybciej niż sądziliśmy. Czy nadążymy za rozwojem AI? Prof. dr hab Andrzej Dragan",
