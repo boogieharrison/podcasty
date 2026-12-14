@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T10:01:06.390Z",
+ "updatedAt": "2026-12-14T01:58:51.946Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,20 @@
   }
  ],
  "episodes": [
+  {
+   "id": "uKju2M-1l-s",
+   "title": "AI zmienia naukę szybciej niż sądziliśmy. Czy nadążymy za rozwojem AI? Prof. dr hab Andrzej Dragan",
+   "channel": "UCvO1VxAIoV3E7IhQ6EAXxyQ",
+   "published": "2026-12-13T18:00:39+00:00",
+   "duration": null
+  },
+  {
+   "id": "-zj1T_dIF4o",
+   "title": "Prezes Allegro ujawnia kulisy konfliktu z Brzoską -  Marcin Kuśmierz w Biznes Klasie",
+   "channel": "UCBGMZgxsjFo_S1KFp_l8nnA",
+   "published": "2026-12-13T16:00:36+00:00",
+   "duration": null
+  },
   {
    "id": "9uex85-uWhc",
    "title": "Jan Rokita vs Wawrzyniec Rymkiewicz. Koniec Zachodu, inteligencji i Polski | #KulturaPoświęcona",
