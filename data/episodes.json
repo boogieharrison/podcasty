@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T00:15:15.015Z",
+ "updatedAt": "2026-12-17T06:07:36.816Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -33,7 +33,7 @@
   },
   {
    "key": "UCBGMZgxsjFo_S1KFp_l8nnA",
-   "title": "Biznes Klasa",
+   "title": "Videos",
    "url": "https://www.youtube.com/channel/UCBGMZgxsjFo_S1KFp_l8nnA"
   }
  ],
@@ -855,7 +855,7 @@
    "title": "Wielki biznes od środka - kto rozdaje karty? Zbigniew Jakubas w Biznes Klasie WYDANIE SPECJALNE",
    "channel": "UCBGMZgxsjFo_S1KFp_l8nnA",
    "published": "2025-05-14T12:25:36+00:00",
-   "duration": null
+   "duration": 0
   },
   {
    "id": "vMpjYpQuaWE",
