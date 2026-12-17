@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:02:45.348Z",
+ "updatedAt": "2026-12-17T00:15:15.015Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "1aExpa2W_-A",
+   "title": "Konfederacja szumi | Nasłuch",
+   "channel": "UCUtQqcVDOl4_AKQh7rqfMPg~| nasłuch",
+   "published": "2026-12-16T18:13:30+00:00",
+   "duration": null
+  },
   {
    "id": "d-KWdJ0ybrc",
    "title": "MENTZEN GRILLUJE #115: Trzy stracone lata Tuska",
