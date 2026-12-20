@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T01:07:43.810Z",
+ "updatedAt": "2026-12-20T06:30:25.430Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -368,6 +368,13 @@
    "duration": 3958
   },
   {
+   "id": "VG6SDHU6Vr0",
+   "title": "Kwestia P(doom) - czy AI jest zagrożeniem dla świata?",
+   "channel": "UCvO1VxAIoV3E7IhQ6EAXxyQ",
+   "published": "2026-10-28T12:55:44+00:00",
+   "duration": null
+  },
+  {
    "id": "nowJZ9tjHCo",
    "title": "MENTZEN GRILLUJE #108: Maharadża Tusk",
    "channel": "PLvJueDNF55uCbuD-O7xKvg5cygZ3MfO_F",
@@ -564,10 +571,24 @@
    "duration": 4091
   },
   {
+   "id": "qomfTPNLm1c",
+   "title": "Major Tarski pokazuje twarz",
+   "channel": "UCvO1VxAIoV3E7IhQ6EAXxyQ",
+   "published": "2026-09-24T17:15:23+00:00",
+   "duration": null
+  },
+  {
    "id": "FvCBODTBi0Y",
    "title": "Bez studiów zbudował milionowy biznes na wsi - Daniel Stachowiak w Biznes Klasie Young",
    "channel": "UCBGMZgxsjFo_S1KFp_l8nnA",
    "published": "2026-09-23T15:00:00+00:00",
+   "duration": null
+  },
+  {
+   "id": "yFh3cWto9q8",
+   "title": "Materia vs. Antymateria",
+   "channel": "UCvO1VxAIoV3E7IhQ6EAXxyQ",
+   "published": "2026-09-22T18:00:18+00:00",
    "duration": null
   },
   {
