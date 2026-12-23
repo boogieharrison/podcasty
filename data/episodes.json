@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:27:53.358Z",
+ "updatedAt": "2026-12-23T23:07:42.957Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "3561sFOKNUo",
+   "title": "Czego nas nauczył rok 2026? | Nasłuch",
+   "channel": "UCUtQqcVDOl4_AKQh7rqfMPg~| nasłuch",
+   "published": "2026-12-23T20:09:35+00:00",
+   "duration": null
+  },
   {
    "id": "9_2q0D5Rq-I",
    "title": "MENTZEN GRILLUJE #116: Podsumowanie 2026 roku",
@@ -519,7 +526,7 @@
    "title": "\"Biznes to wojna\". Tak Polak walczy o kontrakty z gigantami - Jakub Wojewski w Biznes Klasie Young",
    "channel": "UCBGMZgxsjFo_S1KFp_l8nnA",
    "published": "2026-10-07T15:00:11+00:00",
-   "duration": null
+   "duration": 3866
   },
   {
    "id": "Cp25tb0Dhak",
