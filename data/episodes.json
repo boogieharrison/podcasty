@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:04:39.069Z",
+ "updatedAt": "2026-12-26T13:19:00.784Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -39,6 +39,13 @@
  ],
  "episodes": [
   {
+   "id": "GZ7X7UYwt5Q",
+   "title": "Aslan ryczy, Kasia Babis się boi. Suma wszystkich strachów | #KulturaPoświęcona",
+   "channel": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
+   "published": "2026-12-26T09:00:09+00:00",
+   "duration": 0
+  },
+  {
    "id": "7mJIWr8slLY",
    "title": "PROF. DUDEK I PODSUMOWANIE 2026! \"ŻYCZĘ TUSKOWI W TYM ROKU JEDNEJ RZECZY...\" | Dudek o Polityce",
    "channel": "PL7rwi_whaW87TSZHm6IppkZ7KnqVcxAXM",
@@ -51,13 +58,6 @@
    "channel": "UCUtQqcVDOl4_AKQh7rqfMPg~| nasłuch",
    "published": "2026-12-23T20:09:35+00:00",
    "duration": null
-  },
-  {
-   "id": "GZ7X7UYwt5Q",
-   "title": "Aslan ryczy, Kasia Babis się boi. Suma wszystkich strachów | #KulturaPoświęcona",
-   "channel": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
-   "published": "2026-12-22T14:16:55+00:00",
-   "duration": 0
   },
   {
    "id": "9_2q0D5Rq-I",
