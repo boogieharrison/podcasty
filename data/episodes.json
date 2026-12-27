@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:24:44.060Z",
+ "updatedAt": "2026-12-27T22:23:40.355Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "JOabNlTNGLg",
+   "title": "Atom, promieniowanie i bomba. Jak odkrycia Marii Skłodowskiej-Curie zmieniły świat? - dr P. Janowski",
+   "channel": "UCvO1VxAIoV3E7IhQ6EAXxyQ",
+   "published": "2026-12-27T18:00:19+00:00",
+   "duration": null
+  },
   {
    "id": "vh9R6PpApws",
    "title": "Jak zbudował fortunę na chlebie? Król polskiego pieczywa odsłania kulisy biznesu",
@@ -694,7 +701,7 @@
    "title": "19-latek robi biznes z Pentagonem. Atakuje rynek wart 60 mld - Maciej Szymczyk w Biznes Klasie Young",
    "channel": "UCBGMZgxsjFo_S1KFp_l8nnA",
    "published": "2026-09-16T15:00:06+00:00",
-   "duration": null
+   "duration": 4203
   },
   {
    "id": "9iO4OwJPljs",
