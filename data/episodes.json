@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:43:25.594Z",
+ "updatedAt": "2026-12-30T23:41:53.551Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "NrXJ-7xlFik",
+   "title": "Czy 2027 zmieni polską politykę? | Nasłuch",
+   "channel": "UCUtQqcVDOl4_AKQh7rqfMPg~| nasłuch",
+   "published": "2026-12-30T21:49:20+00:00",
+   "duration": null
+  },
   {
    "id": "JOabNlTNGLg",
    "title": "Atom, promieniowanie i bomba. Jak odkrycia Marii Skłodowskiej-Curie zmieniły świat? - dr P. Janowski",
