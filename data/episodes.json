@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:55:37.448Z",
+ "updatedAt": "2027-01-02T00:46:39.313Z",
  "channels": [
   {
    "key": "PLcCngfT_WRdZOV0fJa2lilPZdTAg-eVSU",
@@ -38,6 +38,13 @@
   }
  ],
  "episodes": [
+  {
+   "id": "YmxGgQuhHCc",
+   "title": "PROF. DUDEK: WSTYDZĘ SIĘ, ŻE BYŁEM RECENZENTEM NAWROCKIEGO. UPODLIŁ SWÓJ URZĄD",
+   "channel": "PL7rwi_whaW87TSZHm6IppkZ7KnqVcxAXM",
+   "published": "2027-01-01T19:00:10+00:00",
+   "duration": 0
+  },
   {
    "id": "NrXJ-7xlFik",
    "title": "Czy 2027 zmieni polską politykę? | Nasłuch",
@@ -86,13 +93,6 @@
    "channel": "PLvJueDNF55uCbuD-O7xKvg5cygZ3MfO_F",
    "published": "2026-12-21T16:49:56+00:00",
    "duration": 2952
-  },
-  {
-   "id": "YmxGgQuhHCc",
-   "title": "PROF. DUDEK: WSTYDZĘ SIĘ, ŻE BYŁEM RECENZENTEM NAWROCKIEGO. UPODLIŁ SWÓJ URZĄD",
-   "channel": "PL7rwi_whaW87TSZHm6IppkZ7KnqVcxAXM",
-   "published": "2026-12-21T10:48:43+00:00",
-   "duration": 0
   },
   {
    "id": "TKGPZisml_Y",
